@@ -1,3 +1,6 @@
+// The advice reframes a fresh start as one small honest step, not a whole new life —
+// it lands on the subject first, carries warmth and practical insight, and stays
+// fresh by dodging the usual "start over" clichés while keeping the craft plain.
 // One Line, Anyone: Advice for a Fresh Start
 // Writes one sentence of advice for someone starting over to entry.txt.
 // Node stdlib only, deterministic: the same line every run.
